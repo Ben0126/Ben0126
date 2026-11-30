@@ -20,7 +20,7 @@
 
 ## 🌱 About Me
 
-M.Eng. ECE student at Oregon State University focused on robotics software: reinforcement learning, control, and multi-drone autonomy. Built a drone-swarm collision-avoidance system in C++ at ITRI (ROS 2, PX4), from Gazebo simulation to a 10-drone flight test. Seeking a Summer 2027 internship in Robotics Software or Autonomy.
+M.Eng. ECE student at Oregon State University focused on robotics software: reinforcement learning, control, and multi-drone autonomy. Built a drone-swarm collision-avoidance system in C++ at ITRI (ROS 2, PX4), from Gazebo simulation to flight tests with up to 8 drones airborne at once. Seeking a Summer 2027 internship in Robotics Software or Autonomy.
 
 - 🎓 **Now**: Master of Engineering in Electrical and Computer Engineering, **Oregon State University** (Sep 2026 - Expected Mar 2028)
 - 🎓 Bachelor of Science in Green Energy and Information Technology, **National Taitung University** (Sep 2020 - Jun 2024) · GPA: 3.3/4.0 | MOST College Student Research Project grant (co-author)
@@ -31,9 +31,9 @@ M.Eng. ECE student at Oregon State University focused on robotics software: rein
 
 <div align="center">
 
-| ✈️ **`10`** | 🚁 **`10`** | 💻 **`50`** | 📚 **`4`** |
+| ✈️ **`8`** | 🚁 **`10`** | 💻 **`50`** | 📚 **`4`** |
 |:---:|:---:|:---:|:---:|
-| Drones in Physical Flight Test | Drones in Gazebo PX4 SITL | Drones in Offline Scaling Harness | Publications |
+| Drones Airborne at Once (Flight Test) | Drones in Gazebo PX4 SITL | Drones in Offline Scaling Harness | Publications |
 
 </div>
 
@@ -43,7 +43,7 @@ M.Eng. ECE student at Oregon State University focused on robotics software: rein
 **Robotics Software Engineering Intern** _(Jul 2026 - Aug 2026)_
 - Built a **multi-robot collision-avoidance planner in C++** (ROS 2, PX4) for a centralized drone swarm. It uses a new APF-based algorithm that avoids collisions without breaking formation.
 - Validated with A/B tests in Gazebo PX4 SITL with up to 10 drones: head-on and crossing drones kept **≥5.4 m** apart vs. as close as 0.04 m with avoidance off. In a 50-drone offline closed-loop harness, the planner used **<1%** of the 20 ms control budget. At that scale, communication was the bottleneck, not compute.
-- In a **10-drone physical flight test**, the other drones steered around two that dropped into failsafe hover on sensor faults.
+- Flight-tested with up to **8 drones airborne at once**, incl. a planned link cut and a head-on pass (3.8 m closest, RTK-GPS).
 - Set up the Claude Code AI coding assistant for the swarm repo. A skeptic subagent must try to refute each major root-cause claim before a fix ships. A hook asks to confirm destructive git or rm commands if changes are uncommitted.
 
 ### 🏫 Republic of China (Taiwan) Army | 
